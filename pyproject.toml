@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pboot-social"
+version = "0.1.0"
+description = "Python 家族的 第三方登录统一抽象：授权 URL、state 一次性校验、token 表单与解析、PKCE、用户信息映射（对齐家族 SOCIAL-BEHAVIOR 规范 J01~J20）"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
